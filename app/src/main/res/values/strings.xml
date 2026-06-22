@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My MAD Lab App</string>
+    <string name="welcome_title">Welcome to MAD Lab</string>
+    <string name="enter_name_hint">Enter your full name</string>
+    <string name="enter_email_hint">Enter your email</string>
+    <string name="btn_submit">Submit</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_cancel">Cancel</string>
+</resources>
